@@ -42,7 +42,7 @@ public class PersonController {
         return ResponseEntity.ok(personDto);
     }
 
-    @Operation(summary = "Получит список Person", description = "Получаем список пользователей по пагинации")
+    @Operation(summary = "Получить список Person", description = "Получаем список пользователей по пагинации")
     @ApiResponse(responseCode = "200", description = "Список сформирован и возращен")
     @ApiResponse(responseCode = "204", description = "Список пустой")
     @GetMapping("/all")
